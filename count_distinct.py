@@ -86,7 +86,7 @@ for n in sizes:
     # 1~n 범위의 랜덤 리스트 생성
     arr = []
     for i in range(n):
-        arr.append(random.randint(1, n))
+        arr.append(random.randint(-n, n))
 
     print("n =", n)
 
